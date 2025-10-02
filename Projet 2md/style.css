@@ -1,0 +1,212 @@
+/* Styles de base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 242, 226);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 235, 207);
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+header img {
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a:hover {
+    color: rgb(255, 86, 86);
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+article {
+    flex: 2;
+    min-width: 300px;
+}
+
+article img.img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.titre {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: rgb(55, 54, 54);
+}
+
+p {
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+aside {
+    flex: 1;
+    min-width: 250px;
+    background: #535050da;
+    padding: 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(61, 60, 60, 0.06);
+    font-size: 14px;
+}
+
+aside h2, aside h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: rgb(255, 242, 226);
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.ft {
+    font-size: 68%;
+}
+
+.para {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 16px;
+}
+
+.galerie {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.galerie img {
+    width: 50px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.Li {
+    margin: 5px 0;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    border-radius: 6px;
+    height: 35px;
+    width: 120px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.fnd_img {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    text-align: center;
+}
+
+.paRag {
+    text-align: center;
+}
+
+@font-face {
+    font-family: "Bathie";
+    src: url("ballpark.ttf");
+}
+
+.Ecriture {
+    font-family: "Bathie";
+}
+
+/* Media Queries pour le Responsive Design */
+
+/* Tablettes (<= 1024px) */
+@media screen and (max-width: 1024px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    aside {
+        margin-top: 20px;
+    }
+    
+    .para {
+        width: 90%;
+    }
+    
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Smartphones (<= 600px) */
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    nav {
+        justify-content: flex-start;
+    }
+
+    article img.img {
+        height: 150px;
+    }
+
+    aside {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 80%;
+    }
+
+    .galerie img {
+        width: 40px;
+    }
+
+    .para {
+        width: 95%;
+    }
+}
